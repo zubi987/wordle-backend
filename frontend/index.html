@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wordle Solver – Local Test</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="title-row">
+        <h1>Wordle Solver</h1>
+
+        <div class="inline-length">
+            <label for="wordLength">Length:</label>
+            <select id="wordLength">
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5" selected>5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- Known -->
+    <div class="section">
+        <h2>Position Known</h2>
+        <div class="input-group" id="knownGroup"></div>
+    </div>
+
+    <!-- Unknown -->
+    <div class="section">
+        <h2>Position Unknown (Anywhere)</h2>
+        <div class="input-group" id="unknownGroup"></div>
+    </div>
+
+    <!-- Excluded -->
+    <div class="section">
+        <h2>Exclude Letters</h2>
+        <div class="input-group" id="excludeGroup"></div>
+    </div>
+
+    <div class="buttons">
+        <button id="resetBtn">Reset</button>
+        <button id="findBtn">Find Words</button>
+    </div>
+
+    <div class="results hidden">
+        <h2>Possible Words</h2>
+        <ul id="resultsList"></ul>
+    </div>
+
+</div>
+
+<script>
+  const WordleConfig = {
+    dict_url: "wordlist/dictionary.json"
+  };
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
